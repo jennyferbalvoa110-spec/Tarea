@@ -1,0 +1,37 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.37111.16 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "postgres", "dbpostgres\postgres.csproj", "{CDAE5B90-A8D8-4BE7-B569-13B2CF1F4A6A}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Interfaz", "Interfaz\Interfaz.csproj", "{72BCABCD-689E-4843-B6F5-F5556C3CDDED}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Negocio1", "Negocio1\Negocio1.csproj", "{41DD3C3F-171B-412B-AB8C-CF845145A2C6}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{CDAE5B90-A8D8-4BE7-B569-13B2CF1F4A6A}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{CDAE5B90-A8D8-4BE7-B569-13B2CF1F4A6A}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{CDAE5B90-A8D8-4BE7-B569-13B2CF1F4A6A}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{CDAE5B90-A8D8-4BE7-B569-13B2CF1F4A6A}.Release|Any CPU.Build.0 = Release|Any CPU
+		{72BCABCD-689E-4843-B6F5-F5556C3CDDED}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{72BCABCD-689E-4843-B6F5-F5556C3CDDED}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{72BCABCD-689E-4843-B6F5-F5556C3CDDED}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{72BCABCD-689E-4843-B6F5-F5556C3CDDED}.Release|Any CPU.Build.0 = Release|Any CPU
+		{41DD3C3F-171B-412B-AB8C-CF845145A2C6}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{41DD3C3F-171B-412B-AB8C-CF845145A2C6}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{41DD3C3F-171B-412B-AB8C-CF845145A2C6}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{41DD3C3F-171B-412B-AB8C-CF845145A2C6}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {7D0BB49A-98A9-4B59-9F7F-0520B6E545BC}
+	EndGlobalSection
+EndGlobal
